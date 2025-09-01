@@ -1,0 +1,90 @@
+.about-us {
+  .about-us-line {
+    width: 4px;
+    height: 48px;
+    background: #e0e0e0;
+    border-radius: 2px;
+    margin-top: 4px;
+  }
+
+  h2 {
+    font-family: 'David Libre', serif;
+    font-weight: 600;
+    font-size: 2.5rem;
+  }
+
+  h6 {
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+  }
+
+  .about-us-text {
+    font-size: 1.15rem;
+    margin-left: 0;
+    max-width: 600px;
+    padding-top: 0.5rem;
+  }
+
+  @media (max-width: 767.98px) {
+    .about-us-line {
+      height: 36px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+    }
+
+    .about-us-text {
+      font-size: 0.93rem;
+      padding-top: 1rem;
+    }
+  }
+}
+
+.stats {
+  .stat-number {
+    font-size: 3.5rem;
+    color: #DAC399;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+
+    /* ✅ Fluid scaling with clamp for readability */
+    font-size: clamp(1.8rem, 6vw, 3.5rem);
+
+    @media (min-width: 768px) {
+      font-size: clamp(3rem, 5vw, 5rem);
+    }
+  }
+
+  .stat-label {
+    font-size: clamp(0.7rem, 2vw, 0.9rem);
+    color: #555;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 0;
+    line-height: 1.3;
+    word-wrap: break-word;
+  }
+
+  .row {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .row > div {
+    flex: 1 1 33%;
+    min-width: 90px; /* ✅ prevents text from shrinking too much */
+    padding: 0 0.5rem;
+    margin-bottom: 1.5rem;
+
+    @media (min-width: 768px) {
+      margin-bottom: 0;
+    }
+  }
+}
+
+/* General paragraph styling */
+p {
+  max-width: 600px;
+  margin: auto;
+  font-family: 'Poppins', sans-serif;
+}

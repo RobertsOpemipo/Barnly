@@ -1,0 +1,85 @@
+/* General Header */
+.header-section {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 1rem 2rem;
+  background: transparent;
+}
+
+.website-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+}
+
+/* Desktop Nav Links */
+.navbar-nav .nav-link {
+  color: white;
+  margin: 0 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #f0c14b;
+}
+
+/* Header Icons */
+.header-icons img {
+  width: 40px;
+  margin-left: 1.5rem;
+}
+
+/* Mobile Toggle */
+.menu-toggle {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* Sidebar */
+.mobile-sidebar {
+  position: fixed;
+  top: 0;
+  right: -250px;
+  width: 250px;
+  height: 100%;
+  background: #111;
+  padding: 2rem 1rem;
+  transition: right 0.3s ease;
+  z-index: 2000;
+}
+
+.mobile-sidebar.open {
+  right: 0;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0;
+}
+
+.sidebar-nav li {
+  margin: 1.5rem 0;
+}
+
+.sidebar-nav a {
+  color: white;
+  font-size: 1.2rem;
+  text-decoration: none;
+}

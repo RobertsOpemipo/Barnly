@@ -1,0 +1,58 @@
+<header class="header-section">
+  <div class="container-fluid">
+    <div class="row align-items-center justify-content-between">
+
+      <!-- ================= DESKTOP NAVBAR ================= -->
+      <div class="col-12 d-none d-md-flex justify-content-between align-items-center">
+        
+        <!-- Logo -->
+        <div class="logo-container">
+          <span class="website-name">Barnly</span>
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="navbar">
+          <ul class="navbar-nav d-flex flex-row">
+            <li class="nav-item"><a class="nav-link" href="/">Collection</a></li>
+            <li class="nav-item"><a class="nav-link" href="/">Company</a></li>
+            <li class="nav-item"><a class="nav-link" href="/">Stories</a></li>
+            <li class="nav-item"><a class="nav-link" href="/">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <!-- Icons -->
+        <div class="header-icons d-flex">
+          <a href="#" class="icon-link">
+            <img src="/assets/images/headericons/bag.png" alt="Shopping Bag" class="header-icon-img" />
+          </a>
+          <a href="#" class="icon-link">
+            <img src="/assets/images/headericons/search.png" alt="Search" class="header-icon-img" />
+          </a>
+        </div>
+      </div>
+
+      <!-- ================= MOBILE NAVBAR ================= -->
+      <div class="col-12 d-flex d-md-none justify-content-between align-items-center">
+        
+        <!-- Logo -->
+        <div class="logo-container">
+          <span class="website-name">Barnly</span>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" (click)="toggleSidebar()">☰</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE SIDEBAR -->
+  <nav class="mobile-sidebar" [class.open]="sidebarOpen">
+    <button class="close-btn" (click)="toggleSidebar()">×</button>
+    <ul class="sidebar-nav">
+      <li><a href="/">Collection</a></li>
+      <li><a href="/">Company</a></li>
+      <li><a href="/">Stories</a></li>
+      <li><a href="/">Contact Us</a></li>
+    </ul>
+  </nav>
+</header>
